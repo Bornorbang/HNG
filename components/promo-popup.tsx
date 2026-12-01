@@ -22,8 +22,8 @@ export function PromoPopup() {
     try { localStorage.setItem(storageKey, localDate()); } catch { /* Closing still works without storage. */ }
     dialog.current?.close();
   };
-  return <dialog ref={dialog} className="promo-popup" aria-label="Black Friday domain sale" onClick={event => { if (event.target === event.currentTarget) dismiss(); }} onCancel={event => { event.preventDefault(); dismiss(); }}>
+  return <dialog ref={dialog} className="promo-popup" aria-label="Anniversary domain sale" onClick={event => { if (event.target === event.currentTarget) dismiss(); }} onCancel={event => { event.preventDefault(); dismiss(); }}>
     <button type="button" className="promo-popup-close" onClick={dismiss} aria-label="Close promotion"><X size={22}/></button>
-    <a href="https://portal.hostingnigeria.com/cart.php?a=add&domain=register" onClick={dismiss} aria-label="Register a domain and view the Black Friday sale"><Image src="/black-friday-domain-sale.png" alt="Black Friday domain sale: .xyz ₦2,118, .com ₦18,372, .buzz ₦2,900 and .biz ₦3,268. Register now." width={1080} height={1350} sizes="(max-width: 500px) 92vw, 460px"/></a>
+    <a href="https://hostingnigeria.com/register-domain/" onClick={dismiss} aria-label="Register a domain and view the anniversary sale"><Image src="/Anniversary Celebration.png" alt="Celebrating Hosting Nigeria's first anniversary: 30% off all domain names." width={1086} height={1448} sizes="(max-width: 500px) 92vw, 460px"/></a>
   </dialog>;
 }

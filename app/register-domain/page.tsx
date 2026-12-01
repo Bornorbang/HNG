@@ -13,10 +13,10 @@ const registerUrl = "https://portal.hostingnigeria.com/cart.php?a=add&domain=reg
 const transferUrl = "https://portal.hostingnigeria.com/cart.php?a=add&domain=transfer";
 const pricingUrl = "https://portal.hostingnigeria.com/index.php?rp=/domain/pricing";
 const extensions = [
-  { name: ".com", price: "19,357", text: "A familiar choice for businesses and ideas with a global audience." },
+  { name: ".com", price: "17,370", text: "A familiar choice for businesses and ideas with a global audience." },
   { name: ".com.ng", price: "7,208", text: "Give your business a distinctly Nigerian online identity." },
   { name: ".ng", price: "15,089", text: "Make a local connection with Nigeria’s country domain." },
-  { name: ".org", price: "20,342", text: "A recognizable address for communities and organizations." },
+  { name: ".org", price: "19,233", text: "A recognizable address for communities and organizations." },
 ];
 const features = [
   { icon: LayoutDashboard, title: "One Client Portal", text: "Manage your domains, hosting and billing from one place." },
