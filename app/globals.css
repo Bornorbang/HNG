@@ -7,6 +7,8 @@
 @media(max-width:650px) { .wrap { width:calc(100% - 36px) }.topbar { font-size:10px }.topbar-inner > div { gap:10px }.header-inner { min-height:70px }.header-actions { gap:6px }.button-light { display:none }.hero-inner { grid-template-columns:1fr }.hero-copy { padding:55px 0 0 }.hero h1 { font-size:46px }.hero-visual { min-height:330px; transform:scale(.8); margin:-15px -30px }.section { padding-block:65px }.section-heading { margin-bottom:30px }.domain-form { flex-wrap:wrap }.domain-form input:not([type=hidden]) { flex-basis:100%; min-height:52px }.domain-form .button { flex:1 }.domain-prices { justify-content:flex-start; gap:18px }.plans-grid,.services-grid { grid-template-columns:1fr }.plan > p { min-height:0 }.benefits-grid { grid-template-columns:1fr }.benefit { min-height:0 }.wordpress-intro { grid-template-columns:1fr; gap:20px }.wordpress-section { padding-top:15px }.cta-inner { align-items:flex-start; flex-direction:column }.cta h2 { font-size:25px }.footer-grid { grid-template-columns:repeat(2,1fr); gap:30px }.footer-about { grid-column:1/-1 } }
 /* Brand assets and desktop hero composition */
 .brand-image { display:block; width:160px; height:auto; }
+.logo { position:relative; }
+.logo::after { content:""; position:absolute; width:34%; aspect-ratio:3 / 2; left:-3%; top:-35%; background:url('/christmas-hat.png') center / contain no-repeat; pointer-events:none; }
 .hero-inner { grid-template-columns:minmax(0, 1.15fr) minmax(0, .85fr); gap:20px; }
 .hero h1 { font-size:clamp(43px, 4.1vw, 56px); max-width:680px; }
 .hero-visual { min-width:0; }
