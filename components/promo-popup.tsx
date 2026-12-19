@@ -22,8 +22,8 @@ export function PromoPopup() {
     try { localStorage.setItem(storageKey, localDate()); } catch { /* Closing still works without storage. */ }
     dialog.current?.close();
   };
-  return <dialog ref={dialog} className="promo-popup" aria-label="Anniversary domain sale" onClick={event => { if (event.target === event.currentTarget) dismiss(); }} onCancel={event => { event.preventDefault(); dismiss(); }}>
+  return <dialog ref={dialog} className="promo-popup" aria-label="Christmas hosting sale" onClick={event => { if (event.target === event.currentTarget) dismiss(); }} onCancel={event => { event.preventDefault(); dismiss(); }}>
     <button type="button" className="promo-popup-close" onClick={dismiss} aria-label="Close promotion"><X size={22}/></button>
-    <a href="https://hostingnigeria.com/register-domain/" onClick={dismiss} aria-label="Register a domain and view the anniversary sale"><Image src="/Anniversary Celebration.png" alt="Celebrating Hosting Nigeria's first anniversary: 30% off all domain names." width={1086} height={1448} sizes="(max-width: 500px) 92vw, 460px"/></a>
+    <a href="https://portal.hostingnigeria.com/index.php?rp=/store/web-hosting" onClick={dismiss} aria-label="View web hosting plans"><Image src="/christmas-hosting.png" alt="Christmas discount: use code Xmas26 for 10% off all annual hosting plans." width={1199} height={1312} sizes="(max-width: 500px) 92vw, 460px"/></a>
   </dialog>;
 }
